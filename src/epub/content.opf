@@ -31,18 +31,18 @@
 		<dc:title id="title">Mr. Standfast</dc:title>
 		<meta property="file-as" refines="#title">Mr. Standfast</meta>
 		<dc:subject id="subject-1">World War, 1914-1918--Fiction</dc:subject>
-		<dc:subject id="subject-2">War stories</dc:subject>
-		<dc:subject id="subject-3">Spy stories</dc:subject>
-		<dc:subject id="subject-4">Hannay, Richard (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-5">Intelligence service--Great Britain--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008113819</meta>
+		<dc:subject id="subject-2">War stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85145220</meta>
+		<dc:subject id="subject-3">Spy stories</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85127066</meta>
+		<dc:subject id="subject-4">Hannay, Richard (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008121384</meta>
+		<dc:subject id="subject-5">Intelligence service--Great Britain--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008104773</meta>
 		<meta property="schema:genre">Adventure</meta>
